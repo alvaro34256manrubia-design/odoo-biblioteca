@@ -3,7 +3,7 @@
 PENDIENTE: explica el proceso empresarial que resuelve
 el proyecto y qué podrá hacer la persona que lo utilice.
 ## Índice
-- [Requisitos](#requisitos)
+- [Requisitos](#requisitos) 
 - [Estructura](#estructura)
 - [Entorno de trabajo](#entorno-de-trabajo)
 - [Arranque](#arranque)
