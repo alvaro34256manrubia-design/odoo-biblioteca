@@ -11,6 +11,7 @@
         'views/libro_views.xml',
         'views/tema_views.xml',
         'views/prestamo_views.xml',
+	'views/res_partner_views.xml',
         ], # archivos a cargar (aún ninguno)
  'application': True, # es una aplicación (tendrá icono)
 }
